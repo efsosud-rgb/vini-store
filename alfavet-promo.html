@@ -355,37 +355,16 @@
 <body>
 
   <!-- Animated Logo Intro -->
-  <div id="intro-overlay">
-    <div class="logo-anim-box">
-      <svg class="logo-svg" viewBox="0 0 360 95" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <!-- ALFA (Navy #283B54) -->
-        <g fill="#283B54">
-          <!-- Stylized A (no crossbar) -->
-          <path class="logo-letter" style="animation-delay:0.05s" d="M12 56 L29 10 L38 10 L55 56 L45 56 L33.5 22 L22 56 Z"/>
-          <!-- L -->
-          <path class="logo-letter" style="animation-delay:0.12s" d="M63 10 L72 10 L72 48 L96 48 L96 56 L63 56 Z"/>
-          <!-- F -->
-          <path class="logo-letter" style="animation-delay:0.19s" d="M104 10 L138 10 L138 18 L113 18 L113 29 L134 29 L134 37 L113 37 L113 56 L104 56 Z"/>
-          <!-- Stylized A (no crossbar) -->
-          <path class="logo-letter" style="animation-delay:0.26s" d="M142 56 L159 10 L168 10 L185 56 L175 56 L163.5 22 L152 56 Z"/>
-        </g>
-        <!-- VET (Teal #4D8A82) -->
-        <g fill="#4D8A82">
-          <!-- V -->
-          <path class="logo-letter" style="animation-delay:0.33s" d="M188 10 L198 10 L211 45 L224 10 L234 10 L215.5 56 L206.5 56 Z"/>
-          <!-- E -->
-          <path class="logo-letter" style="animation-delay:0.40s" d="M242 10 L277 10 L277 18 L251 18 L251 29 L273 29 L273 37 L251 37 L251 48 L278 48 L278 56 L242 56 Z"/>
-          <!-- T -->
-          <path class="logo-letter" style="animation-delay:0.47s" d="M284 10 L324 10 L324 18 L308.5 18 L308.5 56 L299.5 56 L299.5 18 L284 18 Z"/>
-        </g>
-        <!-- Divider Line -->
-        <line class="logo-line" x1="12" y1="67" x2="324" y2="67" stroke="#64748B" stroke-width="1.5"/>
-        <!-- DISTRIBUIDORA -->
-        <text class="logo-sub" x="168" y="86" text-anchor="middle" fill="#283B54" font-family="Segoe UI, sans-serif" font-size="13" font-weight="600">DISTRIBUIDORA</text>
-      </svg>
-      <div class="intro-tagline">Linha Provets · Hora do Banho</div>
+  <div id="intro-overlay" style="background: #E8E9E4;">
+    <div class="logo-anim-box" style="position:relative; overflow:hidden; border-radius:16px; padding:12px;">
+      <img src="assets/logo-alfavet.png" alt="ALFAVET Distribuidora" style="width:min(480px, 86vw); height:auto; display:block; opacity:0; transform:scale(0.94); animation: letterIn 0.8s cubic-bezier(0.22,1,0.36,1) forwards;" />
+      <div style="position:absolute; top:0; left:-60%; width:40%; height:100%; background:linear-gradient(105deg, transparent 20%, rgba(255,255,255,0.65) 50%, transparent 80%); animation: sweep 1.3s ease-in-out 0.6s forwards;"></div>
+      <div class="intro-tagline" style="color:#283B54; margin-top:10px;">Linha Provets · Hora do Banho</div>
     </div>
   </div>
+  <style>
+    @keyframes sweep { to { left: 130%; } }
+  </style>
 
   <!-- Top HUD -->
   <header class="hud-top">
